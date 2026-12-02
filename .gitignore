@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs & distributions
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Cache & runtime data
+.npm
+.eslintcache
+.stylelintcache
+.cache/
+*.tsbuildinfo
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Testing & coverage
+coverage/
+.nyc_output/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+ServiceAccountKey.json
